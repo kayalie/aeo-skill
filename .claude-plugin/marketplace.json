@@ -1,0 +1,5 @@
+{
+  "name": "aeo-skill",
+  "owner": {"name": "Enes Kayali"},
+  "plugins": [{"name": "aeo", "source": "./", "description": "Answer Engine Optimization end to end: prompt panel, multi-engine runs, share of voice, citations, fixes, reruns."}]
+}
